@@ -8,6 +8,7 @@ import os
 import time
 import urllib.request
 import uuid
+import secrets_local
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 
@@ -39,8 +40,8 @@ SENSOR_TYPES = TEMP_HUM_TYPES | OTHER_SENSOR_TYPES
 
 # ---------- SwitchBot API ----------
 def _headers():
-    token = os.environ["SWITCHBOT_TOKEN"]
-    secret = os.environ["SWITCHBOT_SECRET"]
+    token = secrets_local.SWITCHBOT_TOKEN
+    secret = secrets_local.SWITCHBOT_SECRET
     t = str(int(time.time() * 1000))
     nonce = str(uuid.uuid4())
     msg = (token + t + nonce).encode("utf-8")
