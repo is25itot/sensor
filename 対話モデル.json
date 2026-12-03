@@ -1,35 +1,26 @@
 {
     "interactionModel": {
         "languageModel": {
-            "invocationName": "change me",
+            "invocationName": "ホームモニター",
             "intents": [
+                { "name": "AMAZON.CancelIntent", "samples": [] },
+                { "name": "AMAZON.HelpIntent", "samples": [] },
+                { "name": "AMAZON.StopIntent", "samples": [] },
+                { "name": "AMAZON.NavigateHomeIntent", "samples": [] },
+                { "name": "AMAZON.FallbackIntent", "samples": [] },
                 {
-                    "name": "AMAZON.CancelIntent",
-                    "samples": []
-                },
-                {
-                    "name": "AMAZON.HelpIntent",
-                    "samples": []
-                },
-                {
-                    "name": "AMAZON.StopIntent",
-                    "samples": []
-                },
-                {
-                    "name": "AMAZON.NavigateHomeIntent",
-                    "samples": []
-                },
-                {
-                    "name": "HelloWorldIntent",
+                    "name": "ShowSensorsIntent",
                     "slots": [],
-                    "samples": ["hello", "ハロー", "こんにちは"]
-                },
-                {
-                    "name": "AMAZON.FallbackIntent",
-                    "samples": []
+                    "samples": [
+                        "センサーを見せて",
+                        "部屋の状態を教えて",
+                        "温度を教えて",
+                        "今の状態",
+                        "更新",
+                        "更新して"
+                    ]
                 }
-            ],
-            "types": []
+            ]
         }
     }
 }
