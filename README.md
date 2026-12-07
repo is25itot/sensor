@@ -3,6 +3,7 @@ SwitchBotのセンサーをAPI経由で取得するやつです
 Alexaスキルです。
 
 ## 構成
+```mermaid
 sequenceDiagram
     autonumber
     participant A as Alexa
@@ -18,6 +19,7 @@ sequenceDiagram
     S-->>L: センサーデータ返却
     L->>APL: RenderDocument レスポンス返却
     APL-->>A: 画面表示 + 音声で読み上げ
+```
 
 
 ## 対応センサー
