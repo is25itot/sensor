@@ -1,6 +1,7 @@
 ## 概要
-SwitchBotのセンサーをAPI経由で取得するやつです
+SwitchBotのセンサーをAPI経由で取得するやつです  
 Alexaスキルです。
+
 
 ## 構成
 ```mermaid
@@ -23,12 +24,12 @@ sequenceDiagram
 
 
 ## 対応センサー
- - Meter
- - Meter Plus
- - Meter Pro
- - Meter Pro CO2
- - Outdoor Meter
- - Hub 2・3・4
+ - Meter(温湿度計)
+ - Meter Plus(温湿度計プラス)
+ - Meter Pro(温湿度計 Pro)
+ - Meter Pro CO2(CO2センサー（温湿度計）)
+ - Outdoor Meter(防水温湿度計)
+ - Hub 2・3・4(ハブ2・ハブ3・ハブ4)
  - Weather Station
  - Contact
  - Motion
